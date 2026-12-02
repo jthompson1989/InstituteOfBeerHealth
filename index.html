@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Institute of Beer Health</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="ticker" aria-label="Breaking news">
+    <div class="ticker-track" id="ticker"></div>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="#" class="logo">
+        <span class="logo-mark">🍺</span>
+        <span class="logo-text">
+          <strong>Institute of Beer Health</strong>
+          <small>Est. Last Thursday · "Do Your Own Research (At The Pub)"</small>
+        </span>
+      </a>
+      <nav class="nav">
+        <a href="#research">The Research</a>
+        <a href="#founder">Our Founder</a>
+        <a href="#quiz">Self-Diagnosis</a>
+        <a href="#sober">SOBER Reports</a>
+        <a href="#disclaimer">Disclaimer</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">⚠ WHAT BIG WATER DOESN'T WANT YOU TO KNOW ⚠</p>
+      <h1>Your Body Is <span class="hl">Begging</span> For Beer.<br>The Science Is <span class="hl">Settled</span>.*</h1>
+      <p class="hero-sub">
+        For decades, the Hydration-Industrial Complex has pushed its so-called "water" on our children.
+        Mainstream doctors won't tell you about the peer-reviewed studies we found by reading only the abstracts.
+        <strong>Wake up, sheeple. Then have a pint.</strong>
+      </p>
+      <div class="hero-actions">
+        <a href="#research" class="btn btn-primary">See The Suppressed Studies</a>
+        <a href="#quiz" class="btn btn-ghost">Am I Dangerously Sober?</a>
+      </div>
+      <p class="fine">*Settled by us. At the bar. After the fourth round.</p>
+      <div class="stats">
+        <div class="stat"><span class="stat-num" data-count="1">0</span><span class="stat-label">Doctors Agree*</span></div>
+        <div class="stat"><span class="stat-num" data-count="8">0</span><span class="stat-label">Studies Cherry-Picked</span></div>
+        <div class="stat"><span class="stat-num" data-count="0">0</span><span class="stat-label">Conclusions Read In Full</span></div>
+        <div class="stat"><span class="stat-num" id="days-counter">0</span><span class="stat-label">Days Without Being Fact-Checked</span></div>
+      </div>
+      <p class="fine">*The doctor is Dr. Thompson. See <a href="#disclaimer">disclaimer</a> re: "Dr."</p>
+    </div>
+  </section>
+
+  <section class="truths">
+    <div class="wrap grid-3">
+      <div class="truth">
+        <h3>💧 Water Is A Chemical</h3>
+        <p>Dihydrogen monoxide is found in 100% of drowning victims. Beer is ~95% water, which means it's only 95% as dangerous. Do the math. (Don't actually do the math.)</p>
+      </div>
+      <div class="truth">
+        <h3>🌾 Natural Immunity</h3>
+        <p>Beer is made from <em>plants</em>. Barley. Hops. Yeast, which is basically a plant if you squint. Water's main ingredient is hydrogen, which is used in <em>BOMBS</em>.</p>
+      </div>
+      <div class="truth">
+        <h3>🧪 Ancient Wisdom</h3>
+        <p>Humans have brewed beer for over 5,000 years. Bottled water has only existed since corporations invented thirst. Our ancestors didn't need "hydration." Look how well they turned out.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="research" class="research">
+    <div class="wrap">
+      <h2>The Research They Tried To Bury</h2>
+      <p class="section-sub">
+        Every study below is real. Every headline below is ours. We have done the hard work of reading the
+        title and skipping the part labeled "Limitations." Click any card to see what we conveniently left out.
+      </p>
+      <div class="filter-bar" id="filters">
+        <button class="chip active" data-filter="all">All Body Parts</button>
+        <button class="chip" data-filter="organs">Organs</button>
+        <button class="chip" data-filter="brain">Brain</button>
+        <button class="chip" data-filter="bones">Bones</button>
+        <button class="chip" data-filter="gut">Gut</button>
+      </div>
+      <div class="studies" id="studies"></div>
+    </div>
+  </section>
+
+  <section id="founder" class="founder">
+    <div class="wrap founder-inner">
+      <div class="portrait" aria-hidden="true">
+        <div class="portrait-face">🧔🏻‍♂️</div>
+        <div class="portrait-glass">🍺</div>
+      </div>
+      <div>
+        <p class="eyebrow">MEET OUR FOUNDER</p>
+        <h2>Dr. Joseph Thompson<sup><a href="#disclaimer" class="footnote">†</a></sup></h2>
+        <p class="credentials">Dr. (Drk.) · Self-Certified Hopologist · Former Regional Darts Runner-Up</p>
+        <p>
+          Dr. Thompson began his independent research in 1998 when he noticed that after six beers,
+          his back pain went away. Mainstream medicine called this "a coincidence" and "not how
+          causation works." Dr. Thompson called it "a calling."
+        </p>
+        <p>
+          Since then he has dedicated his life to the study of beer, conducting over 14,000 personal
+          clinical trials, all with a sample size of one. He has been banned from three academic
+          conferences, two Applebee's, and the comment section of a public health agency.
+        </p>
+        <blockquote>
+          "They laughed at Galileo. They laughed at Copernicus. They're laughing at me too, but
+          honestly I think that's because I fell off the stool."
+          <cite>— Dr. Joseph Thompson, Founder &amp; Chief Drunkard</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials">
+    <div class="wrap">
+      <h2>Real Testimonials From Real Patrons*</h2>
+      <div class="grid-3">
+        <figure class="testimonial">
+          <blockquote>"I used to drink 8 glasses of water a day. Then I did my own research. Now I drink 8 glasses of something else a day."</blockquote>
+          <figcaption>— Gary, 54, Self-Employed (Disputed)</figcaption>
+        </figure>
+        <figure class="testimonial">
+          <blockquote>"My doctor said my liver numbers were 'alarming.' But who are you going to trust, someone with a medical degree or a guy at the end of the bar?"</blockquote>
+          <figcaption>— Brenda, 47, Free Thinker</figcaption>
+        </figure>
+        <figure class="testimonial">
+          <blockquote>"Ever since I quit water cold turkey, I haven't once been bothered by clarity."</blockquote>
+          <figcaption>— Dale, Age Unclear</figcaption>
+        </figure>
+      </div>
+      <p class="fine center">*Patrons of the Rusty Tap, 9:40pm–close.</p>
+    </div>
+  </section>
+
+  <section id="quiz" class="quiz">
+    <div class="wrap narrow">
+      <h2>Are You Suffering From Sobriety?</h2>
+      <p class="section-sub">Sobriety is a silent condition. Many sufferers don't even know they're experiencing it. Check all that apply.</p>
+      <form id="quiz-form" class="quiz-form">
+        <label><input type="checkbox" value="2"> I remember everything I did last night</label>
+        <label><input type="checkbox" value="2"> I have voluntarily drunk water in the past 24 hours</label>
+        <label><input type="checkbox" value="1"> I can operate heavy machinery</label>
+        <label><input type="checkbox" value="1"> My texts are spelled correctly</label>
+        <label><input type="checkbox" value="3"> I trust "the experts"</label>
+        <label><input type="checkbox" value="1"> I own a reusable water bottle (Big Water merch)</label>
+        <label><input type="checkbox" value="2"> I've never said "I love you, man" to a stranger</label>
+        <button type="submit" class="btn btn-primary">Get My Diagnosis</button>
+      </form>
+      <div id="quiz-result" class="quiz-result" hidden></div>
+    </div>
+  </section>
+
+  <section id="sober" class="sober">
+    <div class="wrap">
+      <h2>S.O.B.E.R. Reporting System</h2>
+      <p class="section-sub">
+        <strong>S</strong>ymptoms <strong>O</strong>bserved <strong>B</strong>ecause <strong>E</strong>veryone <strong>R</strong>efused (a beer).
+        Anyone can submit a report. No verification required. That's what makes it so reliable.
+      </p>
+      <div class="sober-grid">
+        <form id="sober-form" class="sober-form">
+          <label>Your Name (or Bar Nickname)
+            <input type="text" id="sober-name" maxlength="40" placeholder="e.g. Big Steve" required>
+          </label>
+          <label>What Happened After Drinking Water?
+            <select id="sober-symptom">
+              <option>Felt hydrated (suspicious)</option>
+              <option>Became annoyingly productive</option>
+              <option>Went to the gym unprompted</option>
+              <option>Remembered my in-laws' names</option>
+              <option>Started reading terms and conditions</option>
+              <option>Woke up at 6am. On purpose.</option>
+            </select>
+          </label>
+          <label>Severity
+            <input type="range" id="sober-severity" min="1" max="10" value="7">
+          </label>
+          <button type="submit" class="btn btn-primary">File Report</button>
+        </form>
+        <div>
+          <div class="report-count">
+            <span id="report-total">0</span> unverified reports filed.<br>
+            <small>Each one is absolute proof.</small>
+          </div>
+          <ul id="report-list" class="report-list"></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="disclaimer" class="disclaimer">
+    <div class="wrap narrow">
+      <h2>⚠ Important Disclaimers</h2>
+      <div class="disclaimer-box primary">
+        <h3>† Regarding the "Dr." in "Dr. Joseph Thompson"</h3>
+        <p>
+          The "Dr." in Dr. Joseph Thompson's name is short for <strong>Drunkard</strong>. It is <em>not</em>
+          short for Doctor. Dr. Thompson holds no medical degree, no doctorate, and no license of any kind,
+          including, as of March, a driver's license. Any resemblance between Dr. Thompson and a qualified
+          medical professional is purely accidental and deeply regrettable.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© <span id="year"></span> Institute of Beer Health. Not affiliated with any brewery, university, or reality.</p>
+      <p class="fine">Not evaluated by any food or drug authority. Not evaluated by anyone, really.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
